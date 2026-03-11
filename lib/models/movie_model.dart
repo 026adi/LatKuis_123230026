@@ -9,6 +9,8 @@ class MovieModel {
   String imgUrl;
   String movieUrl;
 
+  static List<MovieModel> savedMovies = [];
+
   MovieModel({
     required this.title,
     required this.year,
